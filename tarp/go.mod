@@ -2,7 +2,7 @@ module github.com/webdataset/tarp/tarp
 
 replace github.com/webdataset/dpipes => ../dpipes
 
-go 1.17
+go 1.23.0
 
 require (
 	github.com/dgraph-io/badger/v3 v3.2103.5
@@ -30,8 +30,8 @@ require (
 	github.com/mattn/go-sqlite3 v1.14.16 // indirect
 	github.com/pkg/errors v0.9.1 // indirect
 	go.opencensus.io v0.24.0 // indirect
-	golang.org/x/net v0.8.0 // indirect
-	golang.org/x/sys v0.6.0 // indirect
+	golang.org/x/net v0.38.0 // indirect
+	golang.org/x/sys v0.31.0 // indirect
 	google.golang.org/protobuf v1.30.0 // indirect
 	gopkg.in/zeromq/goczmq.v4 v4.1.0 // indirect
 )
